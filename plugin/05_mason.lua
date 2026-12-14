@@ -16,10 +16,10 @@ require("mason-tool-installer").setup({
     "stylua", -- formatter
 
     -- web dev
-    "html-lsp",
-    "css-lsp",
+    -- "html-lsp",
+    -- "css-lsp",
     -- "eslint-lsp",
-    "typescript-language-server",
+    -- "typescript-language-server",
     -- "svelte-language-server",
 
     -- python

@@ -41,14 +41,14 @@ local servers = {
   "lua_ls",
 
   -- web dev
-  "html",
-  "cssls",
+  -- "html",
+  -- "cssls",
   -- "eslint",
-  "ts_ls",
+  -- "ts_ls",
   -- "svelte",
 
   -- python
-  "basedpyright",
+  -- "basedpyright",
   -- "ruff",
 
   -- rust

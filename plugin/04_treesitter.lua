@@ -6,10 +6,10 @@ vim.pack.add({
 local ensure_installed = {
   "rust",
   "python",
-  "html",
-  "css",
-  "javascript",
-  "typescript",
+  -- "html",
+  -- "css",
+  -- "javascript",
+  -- "typescript",
   "toml",
   "json",
   "sql",
@@ -52,8 +52,8 @@ vim.api.nvim_create_autocmd("FileType", {
     map("ic", "@class.inner")
     map("am", "@call.outer")
     map("im", "@call.inner")
-    map("ao", "@conditional.outer")
-    map("io", "@conditional.inner")
+    map("an", "@conditional.outer")
+    map("in", "@conditional.inner")
     map("al", "@loop.outer")
     map("il", "@loop.inner")
   end,
